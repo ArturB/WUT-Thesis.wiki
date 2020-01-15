@@ -1,7 +1,6 @@
 [ref:overleaf]: https://www.overleaf.com/latex/templates/wut-thesis/vfvvdqztfqbt
 [ref:current-zip]: https://github.com/ArturB/WUT-Thesis/releases/tag/2.1.0
 [ref:alpha-zip]: https://github.com/ArturB/WUT-Thesis/releases/tag/2.1.0
-[ref:poradnik-ii]: http://www.ii.pw.edu.pl/index.php/ii_pol/Instytut-Informatyki/Nauczanie/Poradnik-dyplomanta/Przygotowanie-pracy-dyplomowej
 [ref:main-tex]: https://github.com/ArturB/WUT-Thesis/blob/master/main.tex
 [ref:cls-file]: https://github.com/ArturB/WUT-Thesis/blob/master/eiti/eiti-thesis.cls
 [ref:makefile]: https://github.com/ArturB/WUT-Thesis/blob/master/Makefile
@@ -22,12 +21,19 @@ Z szablonu można korzystać na dwa sposoby:
 - w przeglądarce, za pomocą narzędzia [Overleaf][ref:overleaf];
 - lokalnie.
 
+Niezależnie od tego, na każdej z tych platform szablon można skompilować za pomocą jednego z trzech popularnych kompilatorów LaTeXa:
+- pdfTeX;
+- LuaTeX;
+- XeTeX.
+
+Najlepsze rezultaty daje kompilacja za pomocą LuaTeXa; pdfTeX daje wynik bardzo podobny do LuaTeXa, ale nie przenosi automatycznie jednoliterowych wyrazów do nowej linii. Kompilacja za pomocą XeTeXa jest niezalecana z uwagi na niedoskonałą obsługę czcionek. Więcej informacji nt. kompilatorów znajduje się w [tym rozdziale](#kompilatory). 
+
 ## Overleaf
 Szablon jest dostępny na platformie webowej [Overleaf][ref:overleaf], co umożliwia korzystanie z niego bez konieczności instalacji TeXa na własnej maszynie.
 
 ![](https://i.imgur.com/z1wV4sC.png)
 
-Niestety wersja dla Overleafa nie zawsze jest aktualna, z uwagi na długotrwały proces aktualizacji: po wysłaniu zgłoszenia do supportu, pracownik Overleafa musi samodzielnie obejrzeć uploadowany szablon i ręcznie go zatwierdzić. Na dzień 15.01.2020, wersja dostępna na Overleafie pokrywa się z aktualną wersją stabilną **2.1.0** i zawiera wszystkie niezbędne funkcje. Ale warto wiedzieć, że czasem wersja na Overleafie może być przestarzała. 
+Niestety wersja dla Overleafa nie zawsze jest aktualna, z uwagi na długotrwały proces aktualizacji: po wysłaniu zgłoszenia do supportu, pracownik Overleafa musi samodzielnie obejrzeć uploadowany szablon i ręcznie go zatwierdzić. Na dzień 15.01.2020, wersja dostępna na Overleafie pokrywa się z aktualną wersją stabilną 2.1.0 i zawiera wszystkie niezbędne funkcje. Ale warto wiedzieć, że czasem wersja na Overleafie może być przestarzała. 
 
 ## Lokalnie
 Najnowsza wersja szablonu jest zawsze dostępna w zakładce [Releases][ref:releases].
@@ -51,7 +57,7 @@ W innych konfiguracjach póki co nie próbowałem, w szczególności nie gwarant
 biber latexmk collection-bibtex-extra collection-fonts-extra collection-latex-extra collection-lang-polish tex-gyre
 ```
 
-**UWAGA:** TeX Live ze wszystkimi pakietami waży około 6,5 GB. Z tego powodu pełna instalacja zajmuje ponad półtorej godziny. Miej to na uwadze.
+**UWAGA:** TeX Live ze wszystkimi pakietami waży około 6,5 GB. Z tego powodu pełna instalacja zajmuje ponad półtorej godziny. Miej to na uwadze, planując sobie swój czas. 
 
 #### Windows 7/8/10: miktex
 1. Zainstaluj MikTeX [ze strony głównej](https://miktex.org/download).
@@ -66,7 +72,7 @@ biber latexmk collection-bibtex-extra collection-fonts-extra collection-latex-ex
 
 <p align="center">
 <img src="https://i.imgur.com/F3pVWDa.png">
- </p>
+</p>
 
 Jeżeli czas oczekiwania na kompilację jest zbyt długi, należy przeinstalować MikTeXa.
 
@@ -111,9 +117,7 @@ make lua
 
 dla kompilacji z użyciem LuaTeX.
 
-Na Windowsie *make* jest dostępny w msys, instalujesz go najlepiej za pomocą [git-scm](https://git-scm.com/).
-
-Można go również pobrać za pomocą *chocolatey*. W tym celu:
+Na Windowsie *make* jest dostępny w msys, instalujesz go najlepiej za pomocą [git-scm](https://git-scm.com/). Można go również pobrać za pomocą *chocolatey*. W tym celu:
 1. Uruchom konsolę PowerShell i wykonaj komendę: ```Set-ExecutionPolicy AllSigned```
 2. Zainstaluj chocolatey według [tej instrukcji](https://chocolatey.org/courses/installation/installing?method=installing-chocolatey?quiz=true). Po wpisaniu komendy ```choco -?``` powinny ukazać się informację o wersji chocolatey.
 3. Wykonaj w cmd.exe na prawach administratora komendę: ```choco install make```.
