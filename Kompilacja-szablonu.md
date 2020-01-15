@@ -19,7 +19,9 @@
 
 Z szablonu można korzystać na dwa sposoby:
 - w przeglądarce, za pomocą narzędzia [Overleaf][ref:overleaf];
-- lokalnie.
+- lokalnie, samodzielnie instalując wymagane pakiety i kompilując szablon.
+
+Z uwagi na prostotę użycia, rekomenduję Wam korzystanie z Overleafa, gdy tylko jest to możliwe (tzn. gdy dostępna tam wersja nie jest zbyt stara w porównaniu do wersji dostępnej na repozytorium). 
 
 Niezależnie od tego, na każdej z tych platform szablon można skompilować za pomocą jednego z trzech popularnych kompilatorów LaTeXa:
 - pdfTeX;
