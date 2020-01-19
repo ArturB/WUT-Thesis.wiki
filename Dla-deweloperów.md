@@ -56,4 +56,4 @@ Każda kolejna wersja szablonu musi być oznaczona numerem wersji w formacie *Ma
    * uniemożliwiają kompilację kodu z użyciem pliku klasy z poprzedniej wersji;
    * znacząco zmieniają wygląd dokumentu (co może wymagać ponownych rozmów z Instytutami);
 * Wersja *Minor* ulega zmianie przy wprowadzaniu nowych funkcji LaTeX-a, np. nowego znacznika, które nie powodują złamania wstecznej kompatybilności;
-* Wersja *Patch* ulega zmianie przy innych niż zmiana kodu LaTeXa (np. komentarze, dokumentacja).
+* Wersja *Patch* ulega zmianie w pozostałych przypadkach (np. bugfixy, komentarze, dokumentacja).
