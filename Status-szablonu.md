@@ -1,6 +1,6 @@
 [ref:poradnik-ii]: http://www.ii.pw.edu.pl/index.php/ii_pol/Instytut-Informatyki/Nauczanie/Poradnik-dyplomanta/Przygotowanie-pracy-dyplomowej
 
-## Bieżący status szablonu (17.01.2020):
+## Bieżący status szablonu (19.01.2020):
 
 |         | Overleaf           | GitHub           |
 |---------|------------------  |------------------|
