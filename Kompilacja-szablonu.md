@@ -56,7 +56,7 @@ W innych konfiguracjach póki co nie próbowałem, w szczególności nie gwarant
 3. Po zakończeniu instalacji, możesz zweryfikować jej poprawność: uruchom TeX Live Manager (GUI) lub tlmgr (w wierszu poleceń) i sprawdź, czy TeX Live ma zainstalowane poniższe pakiety:
 
 ```
-biber latexmk collection-bibtex-extra collection-fonts-extra collection-latex-extra collection-lang-polish tex-gyre
+biber latexmk collection-bibtex-extra collection-fonts-extra collection-latex-extra collection-lang-polish
 ```
 
 **UWAGA:** TeX Live ze wszystkimi pakietami waży około 6,5 GB. Z tego powodu pełna instalacja zajmuje ponad półtorej godziny. Miej to na uwadze, planując sobie swój czas. 
