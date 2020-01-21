@@ -2,9 +2,9 @@
 
 ## Bieżący status szablonu (19.01.2020):
 
-|         | Overleaf           | GitHub           |
-|---------|------------------  |------------------|
-| Wersja: | 2.1.0 (13.01.2020) | 2.1.1 (aktualna) |
+|         | Overleaf         | GitHub           |
+|---------|------------------|------------------|
+| Wersja: | 2.1.1 (aktualna) | 2.1.1 (aktualna) |
 
 Na posiedzeniu Komisji Kształcenia w dniu 19.11.2019, przyjęto następujące ustalenia:
 - szablon powstał w Instytucie Informatyki i na rok akademicki 2019-2020 pozostaje **oficjalnie rekomendowanym** szablonem w tym Instytucie;
