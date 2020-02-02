@@ -38,11 +38,11 @@ Szablon jest dostępny na platformie webowej [Overleaf][ref:overleaf], co umożl
 Niestety wersja dla Overleafa nie zawsze jest aktualna, z uwagi na długotrwały proces aktualizacji: po wysłaniu zgłoszenia do supportu, pracownik Overleafa musi samodzielnie obejrzeć uploadowany szablon i ręcznie go zatwierdzić. Na dzień 15.01.2020, wersja dostępna na Overleafie pokrywa się z aktualną wersją stabilną 2.1.0 i zawiera wszystkie niezbędne funkcje. Ale warto wiedzieć, że czasem wersja na Overleafie może być przestarzała. 
 
 ### Aktualizacja do TeX Live 2019
-Dotychczas Overleaf wykorzystywał TeX Live 2018, ale [23 stycznia 2020 roku Overleaf zaktualizował](https://www.overleaf.com/blog/tex-live-2019-upgrade-january-2020) go do wersji 2019.
+Dotychczas Overleaf wykorzystywał TeX Live 2018, ale [23 stycznia 2020 roku Overleaf zaktualizował go](https://www.overleaf.com/blog/tex-live-2019-upgrade-january-2020) do wersji 2019.
 
 Jeżeli stworzyłeś swój projekt przed 23 stycznia 2020 roku, to wystarczy go sklonować. Nowa kopia projektu będzie wykorzystywała już TeX Live'a 2019.
 
-Wersja 2019 jest niezbędna, jeżeli korzystasz z funkcji ```\captionsetup```. Możesz przeczytać o tym [tutaj](https://github.com/ArturB/WUT-Thesis/issues/36).
+Wersja 2019 jest niezbędna, jeżeli korzystasz z funkcji ```\captionsetup```. Możesz przeczytać o tym problemie [tutaj](https://github.com/ArturB/WUT-Thesis/issues/36).
 
 ## Lokalnie
 Najnowsza wersja szablonu jest zawsze dostępna w zakładce [Releases][ref:releases].
